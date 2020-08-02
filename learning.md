@@ -15,3 +15,8 @@ There are plenty of information available on the web about the JetRacer, here ar
 
 ### Classes and seminars
 * [MIT BWSI 2017 about autonomous cars](https://www.youtube.com/watch?v=tqLaCJfkVaI&list=PLXYLzZ3XzIbgq4Eg-MxeIC3UTbanP6jIM)
+
+### Technologies
+* Python: follow the official tutorial or the one you prefer
+* Linux/Ubuntu: learn to use bash shell
+* ROS
